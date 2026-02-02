@@ -1,0 +1,16 @@
+img{
+    height: 500px;
+    width: 500px;
+    shape-image-threshold: circle;
+}
+header{
+    background-color: darkgreen;
+    height: 70px;
+    text-decoration: none;
+    text-align-last: right;
+    caret-color: white;
+    color: black;
+}
+input{
+    margin: right="50%"
+}

@@ -1,0 +1,28 @@
+fieldset
+{
+    border: 1px solid red;
+    width: 400px;
+    line-height: 30px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: blue;
+    color: white;
+}
+form
+{
+      text-align: center;
+      text-decoration-line:none;
+}
+body{
+    padding-top: 200px;
+}
+h2{
+    text-decoration: none;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+label{
+    text-decoration-line: none;
+}

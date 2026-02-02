@@ -1,0 +1,8 @@
+Kidneys (l)
+Kidneys (r)
+Liver
+Lungs (L)
+Lungs (r)
+Heart
+Eyes
+Blood
